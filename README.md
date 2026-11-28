@@ -1,6 +1,5 @@
 # Tiny Dialogue
 
-<!-- TODO: add demo GIF here: docs/demo.gif -->
 ![demo](docs/demo.gif)
 
 A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one runner node, a few signals.
