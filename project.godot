@@ -1,0 +1,11 @@
+config_version=5
+
+[application]
+
+config/name="Tiny Dialogue (dev project)"
+config/features=PackedStringArray("4.3")
+run/main_scene="res://examples/guard_demo.tscn"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/tiny_dialogue/plugin.cfg")

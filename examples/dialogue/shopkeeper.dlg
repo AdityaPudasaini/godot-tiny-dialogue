@@ -1,0 +1,20 @@
+# Game code sets "has_gold" before this runs: runner.set_variable("has_gold", true)
+label start
+Shopkeeper: Welcome! Looking for something?
+choice
+- "A sword." -> sword
+- "Nothing, thanks." -> bye
+
+label sword
+if has_gold -> buy
+Shopkeeper: Come back when you have gold.
+end
+
+label buy
+set bought_sword = true
+Shopkeeper: A fine choice. Here you go.
+end
+
+label bye
+Shopkeeper: Safe travels.
+end

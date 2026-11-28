@@ -1,0 +1,16 @@
+# Example from the PRD. Run it with tests/smoke.gd.
+label start
+Guard: Halt! Who goes there?
+choice
+- "A traveler." -> traveler
+- "None of your business." -> rude
+
+label traveler
+set met_guard = true
+Guard: Then pass, traveler.
+end
+
+label rude
+if met_guard -> traveler
+Guard: Watch your tone.
+end
