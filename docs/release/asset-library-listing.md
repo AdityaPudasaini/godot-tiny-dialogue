@@ -11,7 +11,7 @@ Fill these in on the submission form. Check the form's current fields before sub
 | Repository host | GitHub |
 | Repository URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue |
 | Issues URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue/issues |
-| Download commit | 59af8a9422027d6c3ebb9678b4fd46161640d9f5 |
+| Download commit | 9f2b1b9555d3c19da191e1c9dfe83974336282ee |
 | Icon URL | https://raw.githubusercontent.com/AdityaPudasaini/godot-tiny-dialogue/main/docs/icon.png |
 | License | MIT |
 
