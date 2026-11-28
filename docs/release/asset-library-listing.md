@@ -4,16 +4,18 @@ Fill these in on the submission form. Check the form's current fields before sub
 
 | Field | Value |
 |---|---|
-| Asset name | Tiny Dialogue (**TODO: final name**) |
-| Category | Tools (or Scripts; pick whichever fits better at submission) |
-| Godot version | **TODO: the version you tested, e.g. 4.3** |
+| Asset name | Tiny Dialogue |
+| Category | Tools |
+| Godot version | 4.7 |
 | Version string | 0.1.0 |
 | Repository host | GitHub |
-| Repository URL | **TODO** |
-| Issues URL | **TODO** (repo URL + /issues) |
-| Download commit | Commit hash of the `v0.1.0` tag |
-| Icon URL | **TODO**: raw URL of a 128x128 PNG/SVG (optional but recommended) |
+| Repository URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue |
+| Issues URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue/issues |
+| Download commit | TODO: add after tagging v0.1.0 (see below) |
+| Icon URL | https://raw.githubusercontent.com/AdityaPudasaini/godot-tiny-dialogue/main/docs/icon.png |
 | License | MIT |
+
+The repo is named `godot-tiny-dialogue` because an unrelated npm package called `tiny-dialogue` exists. The addon name and folder stay `Tiny Dialogue` / `tiny_dialogue`.
 
 ## Description (paste)
 A lightweight, text-first dialogue system for Godot 4. Write branching conversations in plain .dlg text files that diff cleanly in git, add one DialogueRunner node and the included dialogue box, and you have a working conversation in about ten minutes.

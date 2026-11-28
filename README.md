@@ -1,11 +1,15 @@
-# Tiny Dialogue (working name)
+# Tiny Dialogue
 
 <!-- TODO: add demo GIF here: docs/demo.gif -->
 ![demo](docs/demo.gif)
 
 A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one runner node, a few signals.
 
-> v0.1 in progress. The `.dlg` syntax is **experimental** and may change.
+> v0.1. Tested on Godot 4.7; earlier 4.x versions are untested.
+>
+> Not related to the `tiny-dialogue` npm package.
+>
+> The `.dlg` syntax is **experimental** and may change.
 
 ## Quickstart
 1. Copy `addons/tiny_dialogue` into your project and enable it in Project Settings > Plugins.

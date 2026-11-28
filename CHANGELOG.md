@@ -7,5 +7,6 @@
 - Guard demo scene
 - Docs: getting started, syntax, API reference, custom UI
 - Shopkeeper example dialogue
+- Final name: Tiny Dialogue (repo: godot-tiny-dialogue)
 - Release drafts in docs/release/
 - Runner shows a line together with an immediately following choice (no extra key press)

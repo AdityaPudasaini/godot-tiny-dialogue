@@ -1,4 +1,4 @@
-# Tiny Dialogue v0.1.0 (working name)
+# Tiny Dialogue v0.1.0
 
 First release: a small, text-first dialogue system for Godot 4. Write conversations in plain `.dlg` files, drop in one runner node and the default dialogue box, and you have branching dialogue in about ten minutes.
 
@@ -19,7 +19,7 @@ First release: a small, text-first dialogue system for Godot 4. Write conversati
 - Not in v0.1: theming hooks, save/load, syntax highlighting, localization, graph editor, portraits (see the roadmap).
 
 ## Requirements
-Godot 4.x. Tested on: **TODO: fill in the version(s) you tested**.
+Godot 4.x. Tested on Godot 4.7 (GUT 9.7.1 for the unit tests). Earlier 4.x versions are untested; reports welcome.
 
 ## Install
 Copy `addons/tiny_dialogue/` into your project, or download from the Godot Asset Library, then enable the plugin in Project Settings > Plugins. See `docs/getting-started.md`.

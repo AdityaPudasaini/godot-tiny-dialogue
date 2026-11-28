@@ -1,6 +1,6 @@
 # Getting started (about 10 minutes)
 
-Tested with Godot 4.3. Record the minimum version you verify here before release.
+Tested with Godot 4.7. Earlier 4.x versions are untested.
 
 ## 1. Install
 Copy `addons/tiny_dialogue/` into your project's `addons/` folder (or install from the Asset Library), then enable **Tiny Dialogue** in Project Settings > Plugins. Enabling it registers the `dialogue_advance` input action and lets Godot import `.dlg` files.
