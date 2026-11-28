@@ -1,0 +1,14 @@
+[remap]
+
+importer="tiny_dialogue.dlg"
+type="Resource"
+uid="uid://dnx7b75ml37ua"
+path="res://.godot/imported/shopkeeper.dlg-f01fe031bf61a684e06ac1b30bbd65d4.res"
+
+[deps]
+
+source_file="res://examples/dialogue/shopkeeper.dlg"
+dest_files=["res://.godot/imported/shopkeeper.dlg-f01fe031bf61a684e06ac1b30bbd65d4.res"]
+
+[params]
+

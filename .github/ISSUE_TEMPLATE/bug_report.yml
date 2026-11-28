@@ -1,0 +1,35 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: input
+    id: godot
+    attributes:
+      label: Godot version
+      placeholder: "4.7 stable"
+    validations:
+      required: true
+  - type: input
+    id: addon
+    attributes:
+      label: Tiny Dialogue version
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: dlg
+    attributes:
+      label: Minimal .dlg file that shows it
+      description: Paste the smallest dialogue that reproduces the problem.
+      render: text
+  - type: textarea
+    id: output
+    attributes:
+      label: Output panel text or error message
+      render: text

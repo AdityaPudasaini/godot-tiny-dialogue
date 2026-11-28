@@ -7,3 +7,5 @@
 /.gitignore export-ignore
 /project.godot export-ignore
 /addons/gut export-ignore
+/.editorconfig export-ignore
+/CONTRIBUTING.md export-ignore

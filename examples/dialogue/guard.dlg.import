@@ -1,0 +1,14 @@
+[remap]
+
+importer="tiny_dialogue.dlg"
+type="Resource"
+uid="uid://f5uis4d5sn55"
+path="res://.godot/imported/guard.dlg-8745e411be54712a2ec1f43b9b2f43fc.res"
+
+[deps]
+
+source_file="res://examples/dialogue/guard.dlg"
+dest_files=["res://.godot/imported/guard.dlg-8745e411be54712a2ec1f43b9b2f43fc.res"]
+
+[params]
+
