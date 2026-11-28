@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.1.0] - 2026-11-28
+## [0.1.1] - 2026-11-28
 - Repo skeleton, plugin.cfg, .dlg import plugin
 - Parser, runner, state
 - Default dialogue box (typewriter, choices, keyboard/gamepad/mouse), `dialogue_advance` action

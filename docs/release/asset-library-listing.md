@@ -7,7 +7,7 @@ Fill these in on the submission form. Check the form's current fields before sub
 | Asset name | Tiny Dialogue |
 | Category | Tools |
 | Godot version | 4.7 |
-| Version string | 0.1.0 |
+| Version string | 0.1.1 |
 | Repository host | GitHub |
 | Repository URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue |
 | Issues URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue/issues |
