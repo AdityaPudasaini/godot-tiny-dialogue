@@ -10,6 +10,8 @@ A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one r
 >
 > The `.dlg` syntax is **experimental** and may change.
 
+**Install:** search for "Tiny Dialogue" in Godot's Asset Store tab, or [view it on the Asset Library](https://godotengine.org/asset-library/asset/5637). You can also copy `addons/tiny_dialogue` from this repo into your project.
+
 ## Quickstart
 1. Copy `addons/tiny_dialogue` into your project and enable it in Project Settings > Plugins.
 2. Write `res://dialogue/guard.dlg` (see `examples/dialogue/guard.dlg`).
