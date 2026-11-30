@@ -12,9 +12,11 @@ A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one r
 
 **Install:** search for "Tiny Dialogue" in Godot's Asset Store tab, or [view it on the Asset Library](https://godotengine.org/asset-library/asset/5637). You can also copy `addons/tiny_dialogue` from this repo into your project.
 
+If you install from a downloaded zip with the Asset Store's **Import...** button, tick **Ignore Asset Root** in the install dialog so the addon lands in `res://addons/tiny_dialogue/`.
+
 ## Quickstart
 1. Copy `addons/tiny_dialogue` into your project and enable it in Project Settings > Plugins.
-2. Write `res://dialogue/guard.dlg` (see `examples/dialogue/guard.dlg`).
+2. Write `res://dialogue/guard.dlg` (see `examples/dialogue/guard.dlg`). Create it in your file manager or text editor inside the project folder; Godot's own "New TextFile" menu may not offer the `.dlg` extension.
 3. Add a `DialogueRunner` node and:
 
 ```gdscript
@@ -22,7 +24,7 @@ A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one r
 
 func _ready() -> void:
 	runner.line_shown.connect(func(speaker, text): print(speaker, ": ", text))
-	runner.dialogue_ended.connect(func(): print("met guard: ", runner.get_variable("met_guard")))
+	runner.dialogue_ended.connect(func(): print("met guard: ", runner.get_variable("met_guard", false)))
 	runner.start(preload("res://dialogue/guard.dlg"), "start")
 ```
 

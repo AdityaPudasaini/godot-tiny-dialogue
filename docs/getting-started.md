@@ -5,8 +5,12 @@ Tested with Godot 4.7. Earlier 4.x versions are untested.
 ## 1. Install
 Copy `addons/tiny_dialogue/` into your project's `addons/` folder (or install from the Asset Library), then enable **Tiny Dialogue** in Project Settings > Plugins. Enabling it registers the `dialogue_advance` input action and lets Godot import `.dlg` files.
 
+If you install from a downloaded zip with the Asset Store's **Import...** button, tick **Ignore Asset Root** in the install dialog so the files land in `res://addons/tiny_dialogue/`. If the Plugins list is empty afterwards, check that the folder is exactly `res://addons/tiny_dialogue/`.
+
 ## 2. Write a dialogue file
-Create `res://dialogue/guard.dlg`:
+Create `res://dialogue/guard.dlg`. Godot's "New TextFile" menu may not offer the `.dlg` extension, so create the file in your file manager or text editor, save it as `guard.dlg` inside your project folder, and Godot imports it when the editor regains focus.
+
+Contents:
 
 ```
 label start
@@ -46,10 +50,12 @@ func _ready() -> void:
 	runner.start(preload("res://dialogue/guard.dlg"), "start")
 
 func _on_dialogue_ended() -> void:
-	print("met guard: ", runner.get_variable("met_guard"))
+	print("met guard: ", runner.get_variable("met_guard", false))
 ```
 
 ## 5. Run it
+Save the scene and press F6. On the "A traveler." path the Output panel prints `met guard: true`; on the other path it prints `false`, because the variable was never set.
+
 Press Space, Enter, click, or gamepad A to skip typing and move on. Use the arrow keys or mouse to pick a choice.
 
 ## Try the demo
