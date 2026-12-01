@@ -1,0 +1,6 @@
+{
+  "dlg": "bad_jump.dlg",
+  "errors": [
+    "bad_jump.dlg:2: bad jump, expected: jump label"
+  ]
+}

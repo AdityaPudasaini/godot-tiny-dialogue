@@ -1,0 +1,6 @@
+{
+  "dlg": "bad_if.dlg",
+  "errors": [
+    "bad_if.dlg:2: bad if, expected: if name -> label"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "dlg": "label_two_words.dlg",
+  "errors": [
+    "label_two_words.dlg:1: label needs a single-word name",
+    "label_two_words.dlg:2: content before the first 'label'",
+    "label_two_words.dlg: file has no labels"
+  ]
+}

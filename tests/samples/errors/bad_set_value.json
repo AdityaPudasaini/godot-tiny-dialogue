@@ -1,0 +1,6 @@
+{
+  "dlg": "bad_set_value.dlg",
+  "errors": [
+    "bad_set_value.dlg:2: value must be true, false, a number or a \"string\""
+  ]
+}

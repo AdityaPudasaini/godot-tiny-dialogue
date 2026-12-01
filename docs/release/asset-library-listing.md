@@ -7,11 +7,11 @@ Fill these in on the submission form. Check the form's current fields before sub
 | Asset name | Tiny Dialogue |
 | Category | Tools |
 | Godot version | 4.7 |
-| Version string | 0.1.1 |
+| Version string | 0.1.2 |
 | Repository host | GitHub |
 | Repository URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue |
 | Issues URL | https://github.com/AdityaPudasaini/godot-tiny-dialogue/issues |
-| Download commit | 9f2b1b9555d3c19da191e1c9dfe83974336282ee |
+| Download commit | 8f77e4aa9ec669a3525e23513bbe3e60bece716a |
 | Icon URL | https://raw.githubusercontent.com/AdityaPudasaini/godot-tiny-dialogue/main/docs/icon.png |
 | License | MIT |
 

@@ -1,0 +1,10 @@
+label start
+choice
+- "Yes" -> yes
+- "No" -> no
+label yes
+Hero: Yes!
+end
+label no
+Hero: No.
+end
