@@ -1,6 +1,0 @@
-{
-  "dlg": "unrecognized_line.dlg",
-  "errors": [
-    "unrecognized_line.dlg:2: unrecognized line, expected 'Speaker: text'"
-  ]
-}

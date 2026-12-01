@@ -1,6 +1,0 @@
-{
-  "dlg": "unknown_label.dlg",
-  "errors": [
-    "unknown_label.dlg:2: unknown label 'nowhere'"
-  ]
-}

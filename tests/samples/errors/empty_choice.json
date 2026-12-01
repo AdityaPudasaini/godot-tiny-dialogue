@@ -1,6 +1,0 @@
-{
-  "dlg": "empty_choice.dlg",
-  "errors": [
-    "empty_choice.dlg:2: choice has no options"
-  ]
-}

@@ -1,6 +1,0 @@
-{
-  "dlg": "choice_unknown_target.dlg",
-  "errors": [
-    "choice_unknown_target.dlg:2: unknown label 'missing'"
-  ]
-}

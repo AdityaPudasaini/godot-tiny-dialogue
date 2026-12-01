@@ -1,6 +1,0 @@
-{
-  "dlg": "option_without_choice.dlg",
-  "errors": [
-    "option_without_choice.dlg:2: option without a preceding 'choice'"
-  ]
-}

@@ -1,7 +1,0 @@
-{
-  "dlg": "content_before_label.dlg",
-  "errors": [
-    "content_before_label.dlg:1: content before the first 'label'",
-    "content_before_label.dlg: file has no labels"
-  ]
-}

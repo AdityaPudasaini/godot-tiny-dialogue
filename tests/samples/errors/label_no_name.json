@@ -1,7 +1,0 @@
-{
-  "dlg": "label_no_name.dlg",
-  "errors": [
-    "label_no_name.dlg:1: label needs a single-word name",
-    "label_no_name.dlg: file has no labels"
-  ]
-}

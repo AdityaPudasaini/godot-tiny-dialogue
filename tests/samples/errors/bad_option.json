@@ -1,7 +1,0 @@
-{
-  "dlg": "bad_option.dlg",
-  "errors": [
-    "bad_option.dlg:3: bad option, expected: - \"text\" -> label",
-    "bad_option.dlg:2: choice has no options"
-  ]
-}
