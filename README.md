@@ -2,6 +2,8 @@
 
 ![demo](docs/demo.gif)
 
+**[Try it in your browser →](https://adityapudasaini.github.io/godot-tiny-dialogue/)** Write a dialogue and play it instantly, with nothing to install.
+
 A lightweight, text-first dialogue system for Godot 4. Plain `.dlg` files, one runner node, a few signals.
 
 > v0.1. Tested on Godot 4.7; earlier 4.x versions are untested.
