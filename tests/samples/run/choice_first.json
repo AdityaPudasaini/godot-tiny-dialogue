@@ -1,0 +1,26 @@
+{
+  "dlg": "choice_first.dlg",
+  "start": "start",
+  "variables": {},
+  "inputs": [
+    1
+  ],
+  "events": [
+    [
+      "choices",
+      [
+        "Yes",
+        "No"
+      ]
+    ],
+    [
+      "line",
+      "Hero",
+      "No."
+    ],
+    [
+      "end"
+    ]
+  ],
+  "final_variables": {}
+}

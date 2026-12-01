@@ -1,0 +1,7 @@
+label start
+Hero: Well?
+choice
+- "Say "hi" now" -> a
+label a
+Hero: Hi.
+end

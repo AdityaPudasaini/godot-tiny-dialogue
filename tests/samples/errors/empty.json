@@ -1,0 +1,6 @@
+{
+  "dlg": "empty.dlg",
+  "errors": [
+    "empty.dlg: file has no labels"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "dlg": "duplicate_label.dlg",
+  "errors": [
+    "duplicate_label.dlg:3: duplicate label 'a'"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "dlg": "bad_set.dlg",
+  "errors": [
+    "bad_set.dlg:2: bad set, expected: set name = value"
+  ]
+}

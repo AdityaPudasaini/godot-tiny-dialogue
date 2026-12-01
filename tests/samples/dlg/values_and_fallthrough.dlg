@@ -1,0 +1,16 @@
+# comment line
+
+label start
+set count = 3
+set name = "Ada"
+set ratio = 1.5
+set flag = false
+Narrator: Count is set.
+if flag -> never
+label middle
+Narrator: Fell through.
+jump finish
+label never
+Narrator: Should not appear.
+label finish
+Narrator: Done: really.

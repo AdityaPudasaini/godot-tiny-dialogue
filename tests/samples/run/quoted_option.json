@@ -1,0 +1,30 @@
+{
+  "dlg": "quoted_option.dlg",
+  "start": "start",
+  "variables": {},
+  "inputs": [
+    0
+  ],
+  "events": [
+    [
+      "line",
+      "Hero",
+      "Well?"
+    ],
+    [
+      "choices",
+      [
+        "Say \"hi\" now"
+      ]
+    ],
+    [
+      "line",
+      "Hero",
+      "Hi."
+    ],
+    [
+      "end"
+    ]
+  ],
+  "final_variables": {}
+}

@@ -1,0 +1,31 @@
+{
+  "dlg": "guard.dlg",
+  "start": "start",
+  "variables": {},
+  "inputs": [
+    1
+  ],
+  "events": [
+    [
+      "line",
+      "Guard",
+      "Halt! Who goes there?"
+    ],
+    [
+      "choices",
+      [
+        "A traveler.",
+        "None of your business."
+      ]
+    ],
+    [
+      "line",
+      "Guard",
+      "Watch your tone."
+    ],
+    [
+      "end"
+    ]
+  ],
+  "final_variables": {}
+}

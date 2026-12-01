@@ -1,0 +1,32 @@
+{
+  "dlg": "values_and_fallthrough.dlg",
+  "start": "start",
+  "variables": {},
+  "inputs": [],
+  "events": [
+    [
+      "line",
+      "Narrator",
+      "Count is set."
+    ],
+    [
+      "line",
+      "Narrator",
+      "Fell through."
+    ],
+    [
+      "line",
+      "Narrator",
+      "Done: really."
+    ],
+    [
+      "end"
+    ]
+  ],
+  "final_variables": {
+    "count": 3,
+    "name": "Ada",
+    "ratio": 1.5,
+    "flag": false
+  }
+}
