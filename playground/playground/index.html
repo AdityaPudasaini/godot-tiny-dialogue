@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Write a Tiny Dialogue file and play the conversation in your browser. No install needed." />
+    <title>Tiny Dialogue Playground</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Tiny Dialogue Playground</h1>
+      <label class="picker">
+        <span>Example</span>
+        <select id="examples"><option value="">Load an example…</option></select>
+      </label>
+      <nav class="links" aria-label="Project links">
+        <a href="https://github.com/AdityaPudasaini/godot-tiny-dialogue">GitHub</a>
+        <a href="https://godotengine.org/asset-library/asset/5637">Asset Library</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section class="pane editor-pane" aria-label="Dialogue editor">
+        <div class="editor-wrap">
+          <div id="gutter" class="gutter" aria-hidden="true"></div>
+          <textarea id="editor" spellcheck="false" wrap="off" aria-label="Dialogue file (.dlg)"></textarea>
+        </div>
+        <div id="error-box" class="error-box" role="alert" hidden>
+          <ul id="errors"></ul>
+        </div>
+        <p id="status" class="status" role="status"></p>
+      </section>
+
+      <section class="pane play-pane" aria-label="Play">
+        <div id="dialogue-box" class="dialogue-box" tabindex="0">
+          <div id="speaker" class="speaker" hidden></div>
+          <p id="text" class="text"></p>
+          <ul id="choices" class="choices" hidden></ul>
+          <span id="indicator" class="indicator" aria-hidden="true" hidden>▼</span>
+        </div>
+        <p id="live" class="sr-only" role="status"></p>
+        <p id="notice" class="notice" hidden></p>
+
+        <section class="vars-panel" aria-labelledby="vars-title">
+          <h2 id="vars-title">Variables</h2>
+          <table id="vars" hidden>
+            <thead class="sr-only"><tr><th scope="col">Name</th><th scope="col">Value</th></tr></thead>
+            <tbody id="vars-body"></tbody>
+          </table>
+          <p id="vars-empty" class="muted">No variables yet. Use <code>set name = value</code>.</p>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <button id="restart" type="button">Restart</button>
+      <span class="muted">Enter or Space to continue · ↑ ↓ to choose · edits reload after a short pause</span>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
